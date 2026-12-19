@@ -1,0 +1,16 @@
+name: astrbot_plugin_fish_heart
+display_name: 鱼的心
+short_desc: 【AstrBot市场最终版·非完全体】完整版与后续更新见GitHub，QQ群1006984947｜给角色一颗会变的心
+desc: |
+  【重要通知】本版本（0.6.0）为 AstrBot 插件市场发布的最后一个版本，且为精简合规版（非插件完全体）；完整版及后续所有更新请前往 GitHub（https://github.com/Vivy33/astrbot_plugin_fish_heart）获取，交流与反馈 QQ 群：1006984947。给你的角色一颗会跳动的心，而不只是一堆记忆。她会因为你的一句话开心、委屈、犯嘀咕，或干脆已读不回；分得清真哄与敷衍，按人记仇绝不迁怒。沉默太久会先翻看近况再自然开口，多句拆分像真人在打字。她有自己的作息：临睡道晚安、舍不得挂线陪聊延睡、熬夜赖床，偶尔醒来还会跟你讲昨晚做的梦；心里攒着小念头与日常偏好，记得住彼此的小约定、生日与每天的心情气象。兼顾私聊陪伴与群聊互动，随附可视化 Web 心境面板，零第三方依赖、与记忆插件各司其职。
+version: 0.6.0
+author: Vivy33
+repo: "https://github.com/Vivy33/astrbot_plugin_fish_heart"
+astrbot_version: ">=4.24.2"
+support_platforms:
+  - aiocqhttp
+tags:
+  - 情绪
+  - 拟人
+  - 主动说话
+  - 类人
