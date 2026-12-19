@@ -3,7 +3,7 @@
     "type": "bool",
     "description": "总开关",
     "default": true,
-    "hint": "【重要通知】本版本（0.6.0）为 AstrBot 插件市场发布的最后一个版本，且为精简合规版（非插件完全体）；完整版及后续更新请前往 GitHub（https://github.com/Vivy33/astrbot_plugin_fish_heart），交流反馈 QQ 群：1006984947。 关闭后暂停心跳、心境注入与主动开口，已有状态和数据都会完整保留。下方按「核心 / 玩法 / 进阶 / 排障」分组，实时状态可在「鱼的心」面板查看。"
+    "hint": "【重要通知】本版本（0.6.2）为 AstrBot 插件市场发布的最后一个版本，且为精简合规版（非插件完全体）；完整版及后续更新请前往 GitHub（https://github.com/Vivy33/astrbot_plugin_fish_heart），交流反馈 QQ 群：1006984947。 关闭后暂停心跳、心境注入与主动开口，已有状态和数据都会完整保留。下方按「核心 / 玩法 / 进阶 / 排障」分组，实时状态可在「鱼的心」面板查看。"
   },
   "identity": {
     "type": "object",
